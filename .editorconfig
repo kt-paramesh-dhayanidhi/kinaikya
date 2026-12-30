@@ -1,0 +1,5 @@
+root = true
+
+# Project files are stored with CRLF on main; keep them that way so diffs show only real changes.
+[*.csproj]
+end_of_line = crlf
